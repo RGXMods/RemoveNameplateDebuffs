@@ -178,11 +178,11 @@ RND clears debuffs from the game's own nameplates and from nameplate addons that
 
 | WoW Version | Interface | Status | TOC File |
 |-------------|-----------|--------|----------|
-| **Midnight (Retail)** | `120007` | Fully Supported | `RemoveNameplateDebuffs.toc` |
-| **WoW Forever Beta (1.60.1.69893)** | `120007` | Fully Supported | `RemoveNameplateDebuffs.toc` |
-| **Mists of Pandaria Classic** | `50504` | Fully Supported | `RemoveNameplateDebuffs.toc` |
-| **Burning Crusade Classic** | `20506` | Fully Supported | `RemoveNameplateDebuffs.toc` |
-| **Classic Era** | `11509` | Fully Supported | `RemoveNameplateDebuffs.toc` |
+| **Midnight (Retail)** | `120107`, `120105` | Declared | `RemoveNameplateDebuffs.toc` |
+| **WoW Forever Beta** | `16001` | Declared | `RemoveNameplateDebuffs.toc` |
+| **Mists of Pandaria Classic** | `50504` | Declared | `RemoveNameplateDebuffs.toc` |
+| **Burning Crusade Classic** | `20506` | Declared | `RemoveNameplateDebuffs.toc` |
+| **Classic Era** | `11509` | Declared | `RemoveNameplateDebuffs.toc` |
 
 </div>
 
