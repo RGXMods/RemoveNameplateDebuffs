@@ -1,319 +1,114 @@
-# <img src="media/rnd_logo.png" width="25" height="25"> <span style="color:#e74c3c">R</span><span style="color:#e74c3c">N</span><span style="color:#e74c3c">D</span> <span style="color:#fff">|</span> <span style="color:#e74c3c">R</span><span style="color:#fff">emove </span><span style="color:#e74c3c">N</span><span style="color:#fff">ameplate </span><span style="color:#e74c3c">D</span><span style="color:#fff">ebuffs</span><span style="color:#e74c3c">!</span>
-## <img src="media/rnd_logo.png" width="20" height="20"> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#3598db">-</span> [<span style="color:#8B1538">R</span><span style="color:#7598b6">ealm</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span>](https://realmgx.com) <span style="color:#e74c3c">Community Project</span>
-
 <div align="center">
 
-<img src="media/rnd_logo.png" alt="RND Logo" width="200">
+<img src="media/rnd_logo.png" alt="Remove Nameplate Debuffs logo" width="144">
 
-[![RND](https://img.shields.io/badge/RND-Remove%20Nameplate%20Debuffs-e74c3c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RGXMods/RemoveNameplateDebuffs)
-[![RGX Mods](https://img.shields.io/badge/RGX-Mods%20Collection-8B1538?style=for-the-badge&logo=github&logoColor=white)](https://discord.gg/hK9N3esnce)
+# <span style="color:#e74c3c">R</span>emove <span style="color:#e74c3c">N</span>ameplate <span style="color:#e74c3c">D</span>ebuffs<span style="color:#e74c3c">!</span>
 
-### <span style="color:#e74c3c">Join the </span> <span style="color:#8B1538">R</span><span style="color:#7598b6">ealm</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Community</span> <span style="color:#3598db">-</span> <span style="color:#8B1538">G</span><span style="color:#7598b6">amers e</span><span style="color:#8B1538">X</span><span style="color:#7598b6">treme!</span> <span style="color:#e74c3c"></span>
-[![Discord](https://img.shields.io/badge/Join%20Our%20Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hK9N3esnce)
+### <span style="color:#e67e23">Clean enemy nameplates, on every supported client</span>
 
-### <span style="color:#e74c3c"></span> <span style="color:#e67e23">*Clean Nameplates, Clear Focus!*</span> <span style="color:#e74c3c"></span>
+[![Release](https://img.shields.io/github/v/release/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=e74c3c)](https://github.com/RGXMods/RemoveNameplateDebuffs/releases)
+[![WoW Retail](https://img.shields.io/badge/WoW-Retail-148eff?style=for-the-badge&logo=worldofwarcraft&logoColor=white)](https://worldofwarcraft.blizzard.com/)
+[![License](https://img.shields.io/github/license/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&color=2dc26b)](LICENSE)
 
-**<span style="color:#e74c3c">R</span><span style="color:#e74c3c">N</span><span style="color:#e74c3c">D</span> <span style="color:#e67e23">is a professional</span> <span style="color:#06c">World of Warcraft</span> <span style="color:#e67e23">addon that removes debuff icon clutter from enemy nameplates so you can focus on what matters — across supported WoW versions.</span>**
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-f16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/remove-nameplate-debuffs)
+[![Wago](https://img.shields.io/badge/Wago-Download-b96ad9?style=flat-square)](https://addons.wago.io/addons/remove-nameplate-debuffs)
+[![Discord](https://img.shields.io/badge/Discord-RealmGX-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/N7kdKAHVVF)
 
-**<img src="media/rnd_logo.png" width="18" height="18" alt="RND logo"> <span style="color:#e67e23">Connect with fellow gamers, get support, and be part of the</span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#e67e23">family!</span>**
-
----
-
-<!-- GitHub Stats & Badges -->
-[![GitHub release](https://img.shields.io/github/v/release/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=success)](https://github.com/RGXMods/RemoveNameplateDebuffs/releases)
-[![GitHub stars](https://img.shields.io/github/stars/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=yellow)](https://github.com/RGXMods/RemoveNameplateDebuffs/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=blue)](https://github.com/RGXMods/RemoveNameplateDebuffs/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=red)](https://github.com/RGXMods/RemoveNameplateDebuffs/issues)
-[![GitHub license](https://img.shields.io/github/license/RGXMods/RemoveNameplateDebuffs?style=for-the-badge&logo=github&color=lightgrey)](LICENSE)
-
-[![GitHub last commit](https://img.shields.io/github/last-commit/RGXMods/RemoveNameplateDebuffs?style=flat-square&logo=github)](https://github.com/RGXMods/RemoveNameplateDebuffs/commits/main)
-[![GitHub commit activity](https://img.shields.io/github/commit-activity/m/RGXMods/RemoveNameplateDebuffs?style=flat-square&logo=github)](https://github.com/RGXMods/RemoveNameplateDebuffs/graphs/contributors)
-[![GitHub repo size](https://img.shields.io/github/repo-size/RGXMods/RemoveNameplateDebuffs?style=flat-square&logo=github)](https://github.com/RGXMods/RemoveNameplateDebuffs)
-
-<!-- Platform Badges -->
-[![CurseForge](https://img.shields.io/badge/CurseForge-Downloads-orange?style=flat-square&logo=curseforge)](https://www.curseforge.com/wow/addons/remove-nameplate-debuffs)
-[![Wago](https://img.shields.io/badge/Wago.io-Downloads-purple?style=flat-square&logo=wago)](https://addons.wago.io/addons/remove-nameplate-debuffs)
-
-<!-- WoW Compatibility -->
-[![WoW Retail](https://img.shields.io/badge/WoW-Midnight-e74c3c?style=flat-square&logo=worldofwarcraft)](https://worldofwarcraft.com)
-[![WoW Classic](https://img.shields.io/badge/WoW-Classic%20Era-e74c3c?style=flat-square&logo=worldofwarcraft)](https://worldofwarcraft.com)
-[![WoW TBC](https://img.shields.io/badge/WoW-Burning%20Crusade%20Classic-e74c3c?style=flat-square&logo=worldofwarcraft)](https://worldofwarcraft.com)
-[![WoW Mists](https://img.shields.io/badge/WoW-Mists%20of%20Pandaria-e74c3c?style=flat-square&logo=worldofwarcraft)](https://worldofwarcraft.com)
-
-[Features](#features) • [Quick Start](#quick-start) • [Commands](#command-reference) • [Compatibility](#compatibility) • [Installation](#installation) • [Support](#support)
+**[Features](#features) | [Installation](#installation) | [Commands](#commands) | [Compatibility](#compatibility) | [Support](#support)**
 
 </div>
 
 ---
 
-## <span style="color:#e74c3c">Join the </span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods Community!</span>
+## <span style="color:#e74c3c">What Is RND?</span>
 
-<div align="center">
+**RND** removes debuff icons from enemy nameplates so the plate shows the
+target, its health, and your own cast information without a wall of auras.
+It installs and works immediately; every behavior is a single toggle.
 
-### <span style="color:#b96ad9"></span> <span style="color:#8B1538">R</span><span style="color:#7598b6">ealm</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#e74c3c">Discord</span> <span style="color:#3598db">-</span> <span style="color:#2dc26b">Your Gaming Home!</span>
+One package serves Retail, WoW Forever, Classic Era, Anniversary/TBC, and
+Mists. The separate Forever and Classic downloads are retired.
 
-[![Join Discord](https://img.shields.io/badge/Join%20Our%20Discord-RealmGX%20Community-7289da?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2)](https://discord.gg/hK9N3esnce)
-
-**<img src="media/rnd_logo.png" width="18" height="18" alt="RND logo"> [<span style="color:#8B1538">R</span><span style="color:#7598b6">ealm </span> <span style="color:#8B1538">G</span><span style="color:#7598b6">amers e</span><span style="color:#8B1538">X</span><span style="color:#7598b6">treme</span>](https://realmgx.com) <span style="color:#3598db">-</span> <span style="color:#4ecdc4">Where WoW Enthusiasts Unite!</span>**
-
-**<span style="color:#e67e23">What awaits you in our Discord:</span>**
-- <span style="color:#2dc26b">**Instant addon support**</span> <span style="color:#e67e23">from the</span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#e67e23">team</span>
-- <span style="color:#ff6b6b">**Feature requests**</span> <span style="color:#e67e23">and direct dev communication</span>
-- <span style="color:#b96ad9">**Beta testing**</span> <span style="color:#e67e23">opportunities for new releases</span>
-- <span style="color:#4ecdc4">**Community of WoW players**</span> <span style="color:#e67e23">sharing tips and experiences</span>
-- <span style="color:#e74c3c">**First to know**</span> <span style="color:#e67e23">about new</span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#e67e23">releases</span>
-- <span style="color:#e67e23">**Events, giveaways**, and community activities</span>
-
-<img src="media/rnd_logo.png" alt="RND Logo" width="100">
-
-**<span style="color:#ff6b6b">WARNING:</span>** <span style="color:#e67e23">May make your enemy nameplates feel naked.</span>
-
-**<span style="color:#2dc26b">The Kiwi Says:</span>** <span style="color:#b96ad9">"Bwwiiiee."</span>
-
-</div>
-
----
-
-<a id="support"></a>
-## <span style="color:#e74c3c">Support </span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span>
-
-<div align="center">
-
-**<span style="color:#e67e23">Your support helps keep</span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#e67e23">alive and constantly improving!</span>**
-
-| | |
-|---|---|
-| [![Donate](https://img.shields.io/badge/Donate-CashApp-00C853?style=for-the-badge&logo=cash-app&logoColor=white)](https://bit.ly/3fyxxSU) | [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/donniedice) |
-| [![GitHub Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/donniedice) | [![Star](https://img.shields.io/badge/-Star%20this%20repository-yellow?style=for-the-badge&logo=github)](https://github.com/RGXMods/RemoveNameplateDebuffs) |
-
-_<span style="color:#e67e23">Every donation helps fund new features and improvements!</span>_
-
-</div>
-
----
-
-## <span style="color:#e74c3c">What is RND?</span>
-
-**<span style="color:#e74c3c">R</span><span style="color:#e74c3c">N</span><span style="color:#e74c3c">D</span> <span style="color:#fff">|</span> <span style="color:#e74c3c">R</span><span style="color:#fff">emove </span><span style="color:#e74c3c">N</span><span style="color:#fff">ameplate </span><span style="color:#e74c3c">D</span><span style="color:#fff">ebuffs</span><span style="color:#e74c3c">!</span>** <span style="color:#e67e23">removes all debuff icon clutter from enemy nameplates in</span> <span style="color:#06c">World of Warcraft</span><span style="color:#e67e23">, giving you a clean and focused view of your targets. Zero configuration required — it works immediately after installation.</span>
-
-### <span style="color:#e74c3c">Why Choose RND?</span>
-- **<span style="color:#2dc26b">Clean Nameplates:</span>** <span style="color:#e67e23">Remove all debuff clutter from enemy nameplates instantly</span>
-- **<span style="color:#e74c3c">Lightweight:</span>** <span style="color:#e67e23">Minimal performance impact, maximum visual clarity</span>
-- **<span style="color:#b96ad9">Zero Configuration:</span>** <span style="color:#e67e23">Works immediately after installation</span>
-- **<span style="color:#4ecdc4">Multi-Version:</span>** <span style="color:#e67e23">Works across supported WoW versions</span>
-- **<span style="color:#ff6b6b">Active Support:</span>** <span style="color:#e67e23">Join our Discord for instant help!</span>
-
----
-
-<a id="features"></a>
 ## <span style="color:#e74c3c">Features</span>
 
-<div align="center">
+| | Feature | What it provides |
+|---|---|---|
+| | **Clean nameplates** | Removes enemy debuff icons from the nameplate aura row |
+| | **Zero configuration** | Works as soon as the addon is enabled |
+| | **Nameplate addon support** | Blizzard default, ElvUI, KUI Nameplates, and TidyPlates |
+| | **Runtime compatibility** | One package selects the right behavior per client |
+| | **Persistent settings** | Enabled state and minimap visibility survive reloads |
+| | **Twelve client locales** | Native text for every supported WoW language, with English fallback |
+| | **Defensive error handling** | Nameplate code paths are guarded so a single frame cannot break the rest |
 
-| Feature | Description |
-|---------|-------------|
-| **Clean Nameplates** | Removes all debuff clutter from enemy nameplates |
-| **Lightweight** | Minimal performance impact, maximum visual clarity |
-| **Whitelist System** | *(Coming Soon)* Choose which debuffs to keep visible |
-| **Zero Configuration** | Works immediately after installation |
-| **Multi-Version** | Works across supported WoW versions |
-| **Multi-Language** | Supports 12 languages with automatic detection |
-| **Persistent Settings** | Settings saved automatically between sessions |
-| **Error Protected** | pcall error handling throughout |
+> Plater support is partial. Plater owns its own aura rendering, so some
+> configurations keep their debuff display.
 
-</div>
+## <span style="color:#e74c3c">Commands</span>
 
-## <span style="color:#e74c3c">Nameplate Compatibility</span>
+```text
+/rnd                 # Shows available commands
+/rnd on | enable     # Enables debuff removal
+/rnd off | disable   # Disables debuff removal
+/rnd status          # Shows the current addon state
+/rnd test            # Tests addon behavior
+/rnd icon on | off   # Shows or hides the minimap icon
+```
 
-RND clears debuffs from the game's own nameplates and from nameplate addons that keep auras in the standard aura containers. A nameplate addon that draws auras its own way keeps showing them; turn its aura display off in that addon.
+## <span style="color:#e74c3c">Compatibility and Requirements</span>
 
----
+RND supports these clients from one package. The interface values live in
+[`RemoveNameplateDebuffs.toc`](RemoveNameplateDebuffs.toc), which is the
+source of truth.
 
-<a id="quick-start"></a>
-### Options and launchers
+- **Retail** — `120107`, `120105`
+- **WoW Forever** — `16001`
+- **Classic Era** — `11509`
+- **Anniversary / TBC** — `20506`
+- **Mists of Pandaria Classic** — `50504`
+- [RGX-Framework](https://github.com/RGXMods/RGX-Framework) 2.19.0 or later is required.
 
-- `/rnd` or `/rnd options` opens the framework settings panel.
-- Left-click the minimap button or the AddOns-menu entry to open settings.
-- Right-click either launcher to toggle debuff removal. Ctrl-right-click the
-  minimap button hides it; the AddOns-menu entry remains available.
-- Panel, slash commands, and runtime use the same saved settings. Changes to
-  removal, welcome output, and icon visibility apply immediately.
-- `/rnd help` lists the remaining commands.
-
-## <span style="color:#e74c3c">Quick Start</span>
-
-1. **<span style="color:#2dc26b">Install</span>** <span style="color:#e74c3c">R</span><span style="color:#e74c3c">N</span><span style="color:#e74c3c">D</span> <span style="color:#e67e23">from your preferred platform</span>
-2. **<span style="color:#4ecdc4">Launch</span>** <span style="color:#06c">World of Warcraft</span>
-3. **<span style="color:#b96ad9">Enable</span>** <span style="color:#e74c3c">R</span><span style="color:#e74c3c">N</span><span style="color:#e74c3c">D</span> <span style="color:#e67e23">in your AddOns menu</span>
-4. **<span style="color:#e74c3c">Debuffs are removed automatically</span>** <span style="color:#e67e23">— no further setup required!</span>
-5. **<span style="color:#2dc26b">Type</span>** `/rnd help` <span style="color:#e67e23">to see all available commands</span>
-
----
-
-<a id="command-reference"></a>
-## <span style="color:#e74c3c">Command Reference</span>
-
-<span style="color:#e67e23">Use</span> <span style="color:#2dc26b">`/rnd`</span> <span style="color:#e67e23">followed by</span><span style="color:#3598db">:</span>
-
-<div align="center">
-
-| Command | Description |
-|---------|-------------|
-| `/rnd` or `/rnd help` | Show all available commands |
-| `/rnd on` or `/rnd enable` | Enable debuff removal |
-| `/rnd off` or `/rnd disable` | Disable debuff removal |
-| `/rnd status` | Check current addon state |
-| `/rnd test` | Test addon functionality |
-| `/rnd icon on` | Show the minimap icon |
-| `/rnd icon off` | Hide the minimap icon |
-
-</div>
-
----
-
-<a id="compatibility"></a>
-## <span style="color:#e74c3c">Compatibility</span>
-
-<div align="center">
-
-| WoW Version | Interface | Status | TOC File |
-|-------------|-----------|--------|----------|
-| **Midnight (Retail)** | `120107`, `120105` | Declared | `RemoveNameplateDebuffs.toc` |
-| **WoW Forever Beta** | `16001` | Declared | `RemoveNameplateDebuffs.toc` |
-| **Mists of Pandaria Classic** | `50504` | Declared | `RemoveNameplateDebuffs.toc` |
-| **Burning Crusade Classic** | `20506` | Declared | `RemoveNameplateDebuffs.toc` |
-| **Classic Era** | `11509` | Declared | `RemoveNameplateDebuffs.toc` |
-
-</div>
-
-**<span style="color:#ff6b6b">Required Dependency:</span>** <span style="color:#e67e23">[RGX-Framework](https://github.com/RGXMods/RGX-Framework) must be installed and enabled.</span>
-
----
-
-<a id="installation"></a>
 ## <span style="color:#e74c3c">Installation</span>
 
-1. **<span style="color:#2dc26b">Download</span>** <span style="color:#e67e23">from your preferred platform</span><span style="color:#3598db">:</span>
-   - [<span style="color:#ff6b6b">CurseForge</span>](https://www.curseforge.com/wow/addons/remove-nameplate-debuffs)
-   - [<span style="color:#b96ad9">Wago.io</span>](https://addons.wago.io/addons/remove-nameplate-debuffs)
-   - [<span style="color:#24292e">GitHub</span>](https://github.com/RGXMods/RemoveNameplateDebuffs/releases)
+1. Install RND from [CurseForge](https://www.curseforge.com/wow/addons/remove-nameplate-debuffs), [Wago](https://addons.wago.io/addons/remove-nameplate-debuffs), or [GitHub Releases](https://github.com/RGXMods/RemoveNameplateDebuffs/releases).
+2. Install the required [RGX-Framework](https://github.com/RGXMods/RGX-Framework) dependency if your addon manager does not resolve it automatically.
+3. Launch your client and enable both addons in the AddOns menu.
+4. Target an enemy and confirm the debuff row is gone. Use `/rnd status` if it is not.
 
-2. **<span style="color:#4ecdc4">Extract</span>** <span style="color:#e67e23">to your</span> <span style="color:#06c">WoW</span> <span style="color:#e67e23">AddOns directory</span><span style="color:#3598db">:</span>
-   - <span style="color:#e67e23">**Retail**: `World of Warcraft/_retail_/Interface/AddOns`</span>
-   - <span style="color:#e67e23">**Classic**: `World of Warcraft/_classic_/Interface/AddOns`</span>
-   - <span style="color:#e67e23">**Classic Era**: `World of Warcraft/_classic_era_/Interface/AddOns`</span>
+Manual installs belong in the client's `Interface/AddOns` folder. If you used
+an older Forever or Classic download, remove that folder first; the current
+package replaces it.
 
-3. **<span style="color:#b96ad9">Restart</span>** <span style="color:#06c">WoW</span> <span style="color:#e67e23">and enable in AddOns menu</span>
+## <span style="color:#e74c3c">Configuration</span>
 
----
+RND is intentionally small: one enabled state, the minimap icon, and the
+client-specific handling behind them. Toggle the addon with `/rnd on` or
+`/rnd off`, and hide the minimap icon with `/rnd icon off`.
 
-## <span style="color:#e74c3c">What's New</span>
-
-_<span style="color:#e67e23">See</span> [<span style="color:#e74c3c">GitHub Releases</span>](https://github.com/RGXMods/RemoveNameplateDebuffs/releases) <span style="color:#e67e23">for the full release history and latest updates.</span>_
-
----
-
-## <span style="color:#e74c3c">Configuration Tips</span>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### <span style="color:#4ecdc4">Recommended Setup:</span>
-- **<span style="color:#2dc26b">Default:</span>** <span style="color:#e67e23">RND works out of the box — no setup needed</span>
-- **<span style="color:#e74c3c">Other nameplate addons:</span>** <span style="color:#e67e23">See the known issues section</span>
-- **<span style="color:#b96ad9">Verify:</span>** <span style="color:#e67e23">Use `/rnd status` to confirm the addon is active</span>
-
-</td>
-<td width="50%" valign="top">
-
-### <span style="color:#4ecdc4">Quick Commands:</span>
-```
-/rnd on         -- Enable debuff removal
-/rnd off        -- Temporarily disable
-/rnd status     -- Check current state
-/rnd help       -- See all commands
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## <span style="color:#e74c3c">Known Issues</span>
-
-### <span style="color:#b96ad9">Nameplate addons that draw their own auras</span>
-- **<span style="color:#ff6b6b">Issue</span><span style="color:#3598db">:</span>** <span style="color:#e67e23">RND cannot clear auras a nameplate addon draws itself</span>
-- **<span style="color:#2dc26b">Workaround</span><span style="color:#3598db">:</span>** <span style="color:#e67e23">Turn off debuff display in that addon's own settings</span>
-
-_<span style="color:#e67e23">For updates on this issue, join our</span> [<span style="color:#7289da">Discord</span>](https://discord.gg/hK9N3esnce)<span style="color:#e67e23">.</span>_
-
----
+If a nameplate addon draws its own auras, RND cannot remove them. Disable that
+addon's aura display or check whether it offers its own debuff filter.
 
 ## <span style="color:#e74c3c">Troubleshooting</span>
 
-**<span style="color:#ff6b6b">Debuffs still showing?</span>**
-- <span style="color:#e67e23">Ensure the addon is enabled with</span> `/rnd status`
-- <span style="color:#e67e23">If you use another nameplate addon, see Known Issues above</span>
-- <span style="color:#e67e23">Try</span> `/reload` <span style="color:#e67e23">to refresh the UI</span>
+- **Debuffs still show** — run `/rnd status`; a Plater or custom nameplate layout may be drawing its own auras.
+- **Nothing changed after enabling** — `/reload`, then recheck with `/rnd test`.
+- **Minimap icon is missing** — `/rnd icon on`.
+- **Errors after a patch** — update RND and RGX-Framework together.
 
-**<span style="color:#ff6b6b">Addon not working after update?</span>**
-- <span style="color:#e67e23">Delete the</span> `RemoveNameplateDebuffs` <span style="color:#e67e23">folder completely and download a fresh copy</span>
-- <span style="color:#e67e23">Reset settings with</span> `/rnd status` <span style="color:#e67e23">to verify current state</span>
+## <span style="color:#e74c3c">Support</span>
 
-**<span style="color:#ff6b6b">Still having trouble?</span>**
-- <span style="color:#e67e23">Join our</span> [<span style="color:#7289da">Discord</span>](https://discord.gg/hK9N3esnce) <span style="color:#e67e23">for instant support</span>
-- <span style="color:#e67e23">Open a</span> [<span style="color:#ff6b6b">GitHub Issue</span>](https://github.com/RGXMods/RemoveNameplateDebuffs/issues)
-
----
-
-## <span style="color:#e74c3c">Upcoming Features</span>
-
-- <span style="color:#2dc26b">**Whitelist System**</span> <span style="color:#e67e23">— Choose specific debuffs to keep visible</span>
-- <span style="color:#e74c3c">**Configuration UI**</span> <span style="color:#e67e23">— In-game settings panel</span>
-- <span style="color:#4ecdc4">**Profile System**</span> <span style="color:#e67e23">— Save and share configurations</span>
-- <span style="color:#ff6b6b">**Advanced Filtering**</span> <span style="color:#e67e23">— Filter by debuff type or source class</span>
-
----
-
-## <span style="color:#e74c3c">Contributing</span>
-
-<span style="color:#e67e23">Contributions are welcome! Feel free to</span><span style="color:#3598db">:</span>
-- <span style="color:#2dc26b">**Report bugs**</span> <span style="color:#e67e23">via</span> [<span style="color:#b96ad9">GitHub Issues</span>](https://github.com/RGXMods/RemoveNameplateDebuffs/issues)
-- <span style="color:#ff6b6b">**Suggest features**</span> <span style="color:#e67e23">in our</span> [<span style="color:#7289da">Discord</span>](https://discord.gg/hK9N3esnce)
-- <span style="color:#4ecdc4">**Help with translations**</span> <span style="color:#e67e23">for global players</span>
-- <span style="color:#2dc26b">**Star the repository**</span> <span style="color:#e67e23">to show your support</span>
-
----
+- **Discord:** [RealmGX](https://discord.gg/N7kdKAHVVF)
+- **Issues and source:** [GitHub](https://github.com/RGXMods/RemoveNameplateDebuffs)
+- **Development:** [GitLab](https://gitlab.dicematrix.cloud/rgxmods/warcraft/RemoveNameplateDebuffs)
 
 ## <span style="color:#e74c3c">License</span>
 
-<span style="color:#e67e23">This project is licensed under the</span> [<span style="color:#2dc26b">MIT License</span>](LICENSE)<span style="color:#e67e23">.</span>
+See [`LICENSE`](LICENSE).
 
 ---
 
 <div align="center">
 
-### <span style="color:#4ecdc4">Thank you for choosing </span> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods! </span>
-
-**<span style="color:#e67e23">Made with by the</span> [<span style="color:#8B1538">R</span><span style="color:#7598b6">ealm</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span>](https://realmgx.com) <span style="color:#e74c3c">Community</span>**
-**<span style="color:#2dc26b">Lead Developer</span><span style="color:#3598db">:</span>** [<span style="color:#b96ad9">DonnieDice</span>](https://github.com/donniedice)
-
-_<span style="color:#e67e23">"Clean nameplates, clear focus, clean victory."</span>_
-
-**<span style="color:#e74c3c">WARNING:</span>** <span style="color:#e67e23">May make your enemy nameplates feel naked.</span>
-
-<img src="media/rnd_logo.png" alt="RND Logo" width="80">
-
-**<span style="color:#2dc26b">The Kiwi Says:</span>** <span style="color:#b96ad9">"Bwwiiiee."</span>
-
----
-
-### <span style="color:#e74c3c">Part of the RGX Mods Collection</span>
-
-[<span style="color:#05dffa">BLU</span>](https://github.com/RGXMods/BLU) | [<span style="color:#05dffa">BLU Classic</span>](https://github.com/RGXMods/BLU_Classic) | [<span style="color:#9b59b6">CCU</span>](https://github.com/RGXMods/CoordinationCloakUtility) | [<span style="color:#ffe568">FFLU</span>](https://github.com/RGXMods/FinalFantasyLevelUp) | [<span style="color:#58be81">BattlePetUtility</span>](https://github.com/RGXMods/BattlePetUtility) | [<span style="color:#58be81">SQP</span>](https://github.com/RGXMods/SimpleQuestPlates) | [<span style="color:#8B4513">SRLU</span>](https://github.com/RGXMods/SkyrimLevelUp)
-
-**<img src="media/rnd_logo.png" width="18" height="18" alt="RND logo"> <span style="color:#8B1538">R</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span> <span style="color:#4ecdc4">Mods</span> <span style="color:#3598db">-</span> <span style="color:#e67e23">Powered by</span> [<span style="color:#8B1538">R</span><span style="color:#7598b6">ealm</span><span style="color:#8B1538">G</span><span style="color:#8B1538">X</span>](https://realmgx.com) <span style="color:#e67e23">Community</span>**
+**Part of the [RealmGX](https://realmgx.com) community project.**
 
 </div>
