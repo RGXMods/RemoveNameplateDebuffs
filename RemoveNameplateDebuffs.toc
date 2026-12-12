@@ -1,5 +1,5 @@
 ## Interface: 120107,120105,16001,11509,20506,50504
-## Version: v3.3.12
+## Version: v3.3.13
 ## X-WoWI-ID: 26320
 ## RequiredDeps: RGX-Framework
 ## X-RGX-Framework-MinVersion: 2.19.0

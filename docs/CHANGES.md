@@ -1,3 +1,8 @@
+## v3.3.13 - 2026-12-12
+
+- One canonical package advertises Retail `120107`, Retail `120105`, Forever `16001`, Classic Era `11509`, Mists `20506` and Anniversary `50504`.
+- Compatibility is selected at load time from the installed client.
+
 ## v3.3.12 - 2026-11-18
 
 - Settings, the options panel, `/rnd`, the minimap button, the nameplate event and the enforcement timer are now one RGX-Framework declaration. Your existing settings (including disabled, hidden-icon and silent-welcome choices) carry over into the framework's Default profile.
