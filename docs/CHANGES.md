@@ -1,3 +1,8 @@
+## v3.3.14 - 2026-12-13
+
+- Minimap left-click toggles removal (right-click opens options).
+- BetterBlizzPlates debuff containers now hide and restore with the addon.
+
 ## v3.3.13 - 2026-12-12
 
 - One canonical package advertises Retail `120107`, Retail `120105`, Forever `16001`, Classic Era `11509`, Mists `20506` and Anniversary `50504`.

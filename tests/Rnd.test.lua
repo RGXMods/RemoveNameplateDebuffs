@@ -176,12 +176,28 @@ decl.every.enforce[2](RND); check(aura.alpha == 0, "the timer keeps them hidden"
 flip(RND, "enabled", false)
 check(aura.alpha == 1 and aura:IsShown(), "the panel toggle restores them the moment it flips off")
 
+-- BetterBlizzPlates compatibility ---------------------------------------------------------------------------
+local bbp = frame()
+bbp.bbpKind = "debuffs"
+local bbpEnumerated = false
+_G.EnumerateFrames = function(f)
+    if not f and not bbpEnumerated then bbpEnumerated = true; return bbp end
+    return nil
+end
+RND, hidden = boot(nil)
+decl.on.NAME_PLATE_UNIT_ADDED(RND, "nameplate1")
+check(bbp.alpha == 0 and not bbp:IsShown(), "BBP debuff containers are hidden while removal is on")
+RND:SetEnabled(false)
+check(bbp.alpha == 1 and bbp:IsShown(), "BBP debuff containers come back when removal is off")
+
 -- Minimap ---------------------------------------------------------------------------------------------------
 RND, hidden = boot(nil)
+decl.minimap.onLeftClick()
+check(RND.db.enabled == false and aura.alpha == 1, "left-click toggles removal off")
+decl.minimap.onLeftClick()
+check(RND.db.enabled == true and aura.alpha == 0, "left-click toggles it back on")
 decl.minimap.onRightClick()
-check(RND.db.enabled == false and aura.alpha == 1, "right-click toggles removal")
-decl.minimap.onRightClick()
-check(RND.db.enabled == true and aura.alpha == 0, "right-click toggles it back")
+check(RND.panel.opened == 1, "right-click opens the options panel")
 said = {}
 decl.minimap.onCtrlRight()
 check(RND.db.minimapIconEnabled == false and hidden[#hidden] == false and #said == 1, "Ctrl+right-click hides the icon and says how to bring it back")
