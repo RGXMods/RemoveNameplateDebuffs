@@ -47,6 +47,8 @@ function RND:HideNameplateDebuffs(unitId)
         return
     end
 
+    self:HideExternalDebuffContainers()
+
     local nameplate = C_NamePlate.GetNamePlateForUnit(unitId)
 
     -- Ensure nameplate and UnitFrame are valid and not forbidden
@@ -171,6 +173,7 @@ end
 
 -- Restore debuffs on all currently visible nameplates
 function RND:RestoreAllNameplateDebuffs()
+    self:RestoreExternalDebuffContainers()
     for _, nameplate in pairs(C_NamePlate.GetNamePlates()) do
         if nameplate and nameplate.UnitFrame then
             local unitId = GetNameplateUnit(nameplate)
@@ -180,6 +183,7 @@ function RND:RestoreAllNameplateDebuffs()
 end
 
 function RND:HideAllNameplateDebuffs()
+    self:HideExternalDebuffContainers()
     for _, nameplate in pairs(C_NamePlate.GetNamePlates()) do
         if nameplate and nameplate.UnitFrame then
             local unitId = GetNameplateUnit(nameplate)
@@ -194,6 +198,43 @@ end
 -- (`/rnd test`): the rebuild visibly blinks all enemy plates, and the
 -- automatic disable path no longer needs it because restore is a pure
 -- inverse of hide (hide never destroys the aura frame's layout).
+-- BetterBlizzPlates draws nameplate auras in its own AuraContainer frames
+-- rather than Blizzard's BuffFrame, so hiding the Blizzard regions leaves its
+-- debuffs visible. Hide only BBP's debuff containers; buffs stay untouched.
+function RND:FindBetterBlizzDebuffContainers()
+    local found = {}
+    if type(EnumerateFrames) ~= "function" then return found end
+    local ok = pcall(function()
+        local frame = EnumerateFrames()
+        while frame do
+            if frame.bbpKind == "debuffs" then
+                found[#found + 1] = frame
+            end
+            frame = EnumerateFrames(frame)
+        end
+    end)
+    if not ok then return {} end
+    return found
+end
+
+function RND:HideExternalDebuffContainers()
+    if not self._bbpDebuffs or #self._bbpDebuffs == 0 then
+        self._bbpDebuffs = self:FindBetterBlizzDebuffContainers()
+    end
+    for _, frame in ipairs(self._bbpDebuffs or {}) do
+        if frame.SetAlpha then frame:SetAlpha(0) end
+        if frame.Hide then frame:Hide() end
+    end
+end
+
+function RND:RestoreExternalDebuffContainers()
+    for _, frame in ipairs(self._bbpDebuffs or {}) do
+        if frame.SetAlpha then frame:SetAlpha(1) end
+        if frame.Show then frame:Show() end
+    end
+    self._bbpDebuffs = nil
+end
+
 function RND:ForceNameplateRefresh()
     SetCVar("nameplateShowEnemies", 0)
     RGX:After(0.3, function()
@@ -448,14 +489,17 @@ RGXAddon(ADDON_NAME, {
             getLines = function()
                 return {
                     { left = "|cffffffffStatus|r", right = RND:IsEnabled() and "|cff00ff00Enabled|r" or "|cffff0000Disabled|r" },
-                    { left = "|cffff7d00Left-Click|r", right = "|cffffffffOpen options|r" },
-                    { left = "|cffff7d00Right-Click|r", right = "|cffffffffToggle debuff removal|r" },
+                    { left = "|cffff7d00Left-Click|r", right = "|cffffffffToggle debuff removal|r" },
+                    { left = "|cffff7d00Right-Click|r", right = "|cffffffffOpen options|r" },
                     { left = "|cff4ecdc4Left-Drag|r", right = "|cffffffffMove around minimap|r" },
                     { left = "|cffe74c3cCtrl+Right-Click|r", right = "|cffffffffHide minimap icon|r" },
                 }
             end,
         },
-        onRightClick = function() RND:SetEnabled(not RND:IsEnabled()) end,
+        onLeftClick = function() RND:SetEnabled(not RND:IsEnabled()) end,
+        onRightClick = function()
+            if RND.panel then RND.panel:Open() end
+        end,
         onCtrlRight = function()
             RND:SetMinimapShown(false)
             if RND.L then
