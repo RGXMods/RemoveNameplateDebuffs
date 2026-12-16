@@ -31,6 +31,7 @@ local function Metadata(field)
     return get and get(ADDON_NAME, field) or nil
 end
 RND.version = tostring(Metadata("Version") or "unknown"):gsub("^v", "")
+local displayTitle = Metadata("Title") or "Remove Nameplate Debuffs!"
 
 -- Settings live in the RGX database (RND.db, created by the declaration below).
 function RND:IsEnabled()
@@ -474,7 +475,8 @@ RGXAddon(ADDON_NAME, {
 
     brand = "ff7d00",
     theme = { primary = { 1, 125 / 255, 0 }, accent = { 1, 0.82, 0 } },
-    title = "Remove Nameplate Debuffs!",
+    title = displayTitle,
+    icon = Metadata("IconTexture") or MINIMAP_ICON_TEXTURE,
 
     slash = { "rnd", handler = function(self, msg) self:HandleSlashCommand(msg) end },
 
@@ -485,7 +487,7 @@ RGXAddon(ADDON_NAME, {
         angleKey = "minimapAngle",
         enabledKey = "minimapIconEnabled",
         tooltip = {
-            title = "|cffff7d00R|r|cffffffffemove|r |cffff7d00N|r|cffffffffameplate|r |cffff7d00D|r|cffffffffebuffs|r|cffff7d00!|r",
+            title = displayTitle,
             getLines = function()
                 return {
                     { left = "|cffffffffStatus|r", right = RND:IsEnabled() and "|cff00ff00Enabled|r" or "|cffff0000Disabled|r" },
