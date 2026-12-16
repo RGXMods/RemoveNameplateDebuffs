@@ -1,3 +1,7 @@
+## v3.3.15 - 2026-12-16
+
+- Restore the RND icon and orange-and-white AddOns list title in Settings and the options header.
+
 ## v3.3.14 - 2026-12-13
 
 - Minimap left-click toggles removal (right-click opens options).

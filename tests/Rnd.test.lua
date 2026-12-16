@@ -30,7 +30,10 @@ end
 local aura = frame()
 local plate = { UnitFrame = { unit = "nameplate1", BuffFrame = aura, IsForbidden = function() return false end } }
 _G.C_NamePlate = { GetNamePlateForUnit = function() return plate end, GetNamePlates = function() return { plate } end }
-_G.C_AddOns = { GetAddOnMetadata = function(_, field) return field == "Version" and "v9.9.9" or nil end }
+local metadata = {}
+for field, value in toc:gmatch("## ([%w]+):[ \t]*([^\r\n]+)") do metadata[field] = value end
+metadata.Version = "v9.9.9"
+_G.C_AddOns = { GetAddOnMetadata = function(_, field) return metadata[field] end }
 _G.GameTooltip = frame()
 _G.SetCVar = function() end
 _G.GetLocale = function() return "enUS" end
@@ -99,6 +102,8 @@ local RND, hidden = boot(nil)
 check(contract and contract[1] == name and contract[2] == 1 and contract[3] == "2.19.0", "the contract handshake names 2.19.0")
 check(decl.dbName == sv and decl.legacyFlat == true, "settings use the RGX database and adopt the old flat table")
 check(decl.table == RND and RND.addonName == name, "the declaration wraps the RND table")
+check(metadata.Title and decl.title == metadata.Title, "Settings retains the AddOns list title")
+check(metadata.IconTexture and decl.icon == metadata.IconTexture, "Settings retains the AddOns list icon")
 check(type(decl.slash) == "table" and decl.slash[1] == "rnd" and type(decl.slash.handler) == "function", "/rnd is declared")
 check(decl.minimap.enabledKey == "minimapIconEnabled" and decl.minimap.angleKey == "minimapAngle" and decl.minimap.defaultAngle == 220,
     "the minimap button stores its angle and visibility in the settings")
